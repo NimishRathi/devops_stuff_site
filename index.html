@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101610">
+  <meta name="description" content="Practical DevOps roadmaps, notes, repositories, docs and free practice resources from @devops_stuff.">
+  <title>DevOps Stuff — useful resources, all in one place</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-wrap">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="DevOps Stuff by Nimish home"><span class="brand-mark">&gt;_</span><span class="brand-copy"><span class="brand-main">devops<span class="muted">_stuff</span></span><span class="brand-byline">by <strong>Nimish</strong></span></span></a>
+      <a class="nav-link" href="#learn">Learn Here <span aria-hidden="true">↘</span></a>
+    </nav>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="status-dot"></span> @DEVOPS_STUFF</div>
+          <h1>DevOps resources.<br><span class="accent">All in one place.</span></h1>
+          <p class="intro">Learn DevOps in simple Hinglish, one reel at a time.</p>
+        </div>
+        <div class="hero-grid" aria-hidden="true"></div>
+      </section>
+
+      <section class="learn-section" id="learn">
+        <div class="section-heading"><div><h2>Learn <span class="accent">here.</span></h2></div></div>
+        <label class="search-box learn-search"><span aria-hidden="true">⌕</span><input id="learn-search" type="search" placeholder="Search topics..." aria-label="Search reel topics"></label>
+        <div class="learn-groups" id="learn-groups"></div>
+        <div class="empty-state learn-empty" id="learn-empty" hidden>No topics match that search.</div>
+      </section>
+
+      <section class="resource-section" id="resources">
+        <div class="resource-grid" id="resource-grid" aria-live="polite"></div>
+      </section>
+
+      <section class="docs-section" id="docs">
+        <div class="section-heading"><div><div class="eyebrow">ROADMAPS &amp; DOCS</div><h2>PDF notes</h2></div></div>
+        <!-- To add a PDF: put the file in the docs folder, copy the whole doc-card link below, then change its href and title. -->
+        <a class="doc-card" href="docs/linux-server-first-8-checks.pdf" target="_blank" rel="noopener noreferrer">
+          <span class="doc-symbol" aria-hidden="true">PDF</span>
+          <span class="doc-copy"><span class="doc-type">LINUX CHEAT SHEET · PDF</span><strong>Server Down? Start with these 8 checks.</strong><small>Quick, read-only diagnostics for your first troubleshooting pass.</small></span>
+          <span class="doc-action">View / download PDF ↗︎</span>
+        </a>
+      </section>
+
+      <section class="contact-section" id="contact">
+        <div><div class="eyebrow">COLLABORATIONS &amp; CONTACT</div><h2>Let’s <span class="accent">connect.</span></h2></div>
+        <div class="contact-links">
+          <a class="contact-card" href="mailto:devops.stufff@gmail.com"><span class="contact-label">CREATOR EMAIL</span><strong>devops.stufff@gmail.com</strong><span class="contact-arrow">↗︎</span></a>
+          <a class="contact-card" href="mailto:nimish.rathi2002@gmail.com"><span class="contact-label">EMAIL</span><strong>nimish.rathi2002@gmail.com</strong><span class="contact-arrow">↗︎</span></a>
+          <a class="contact-card" href="tel:+918962741232"><span class="contact-label">PHONE</span><strong>+91 89627 41232</strong><span class="contact-arrow">↗︎</span></a>
+        </div>
+      </section>
+    </main>
+    <footer><a class="brand footer-brand" href="#top"><span class="brand-mark">&gt;_</span><span class="brand-copy"><span class="brand-main">devops<span class="muted">_stuff</span></span><span class="brand-byline">by <strong>Nimish</strong></span></span></a><span>Learn. Practice. Repeat.</span><a href="#top" class="back-top">Top ↑</a></footer>
+  </div>
+  <script src="resources.js"></script>
+  <script src="script.js"></script>
+  <script src="learn.js"></script>
+</body>
+</html>
